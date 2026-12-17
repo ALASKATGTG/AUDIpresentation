@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07080a">
+  <meta name="description" content="Audi RS 6 Avant performance. Осмотрите кузов в 3D, выберите цвет и запустите анимацию разгона до 305 км/ч.">
+  <meta property="og:image" content="https://alaskatgtg.github.io/AUDIpresentation/rs6/assets/avant.webp">
+  <title>Audi RS 6 Avant performance — интерактивный обзор</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ed0028' d='M7 5H32L25 27H0Z'/%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="assets/avant.webp" fetchpriority="high">
+  <link rel="preload" href="assets/onest.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="rings" viewBox="0 0 100 35"><g fill="none" stroke="currentColor" stroke-width="3.3"><circle cx="17.5" cy="17.5" r="15.4"/><circle cx="39.17" cy="17.5" r="15.4"/><circle cx="60.83" cy="17.5" r="15.4"/><circle cx="82.5" cy="17.5" r="15.4"/></g></symbol>
+    <symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+    <symbol id="cube" viewBox="0 0 24 24"><path d="M12 1.8 21 7v10l-9 5.2L3 17V7zM3 7l9 5.2L21 7m-9 5.2v10M7.5 4.5l9 5.1"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="shrink" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+    <symbol id="spin" viewBox="0 0 24 24"><path d="M15 5c4 .6 7 3.2 7 6.5 0 4-4.4 7-10 7s-10-3-10-7C2 8 5 5 10 5m-3-3 3.5 3L7 8"/></symbol>
+    <symbol id="reset" viewBox="0 0 24 24"><path d="M3.5 10a8.6 8.6 0 1 1 1.6 7M3.5 4v6h6"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="play-icon" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M6 3.5 20 12 6 20.5Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+    <symbol id="move" viewBox="0 0 24 24"><path d="M2 12h20m-5-5 5 5-5 5M7 7l-5 5 5 5"/></symbol>
+  </svg>
+  <header>
+    <a class="brand" href="#overview" aria-label="Audi. Обзор"><svg><use href="#rings"/></svg></a>
+    <nav id="nav" aria-label="Разделы">
+      <a href="#overview" aria-current="page">Обзор</a>
+      <a href="#model">3D-модель</a>
+      <a href="#performance">Динамика</a>
+      <a href="#specs">Характеристики</a>
+    </nav>
+    <div class="utilities">
+      <button id="sound" aria-label="Звук двигателя" aria-pressed="false"><span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="soundLabel">Звук выкл.</span></button>
+      <button id="full" aria-label="На весь экран"><svg class="icon"><use href="#expand"/></svg></button>
+      <button id="hamburger" aria-controls="nav" aria-expanded="false" aria-label="Меню"><svg class="icon"><use href="#menu"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section class="page current" id="overview" aria-label="Обзор">
+      <div class="photo"><img alt="Серый Audi RS 6 Avant performance в тоннеле, вид спереди в три четверти" src="assets/avant.webp" fetchpriority="high"></div>
+      <div class="intro">
+        <p class="kicker"><i></i>Audi Sport</p>
+        <h1><span class="sr">Audi RS 6</span>
+          <svg class="wordmark" viewBox="0 0 382 100" fill="currentColor" aria-hidden="true">
+            <g transform="translate(22 1) skewX(-12)" fill-rule="evenodd">
+              <path d="M0 0H91Q110 0 110 18V43Q110 59 92 61L116 98H79L57 64H32V98H0ZM32 22V42H72Q78 42 78 36V28Q78 22 72 22Z"/>
+              <path d="M226 0V23H158Q152 23 152 28V31Q152 36 158 36L208 40Q227 41 227 59V78Q227 98 206 98H120V75H189Q195 75 195 70V67Q195 62 189 62L139 58Q120 57 120 39V20Q120 0 141 0Z"/>
+              <path d="M356 0V22H288Q281 22 281 29V38H338Q358 38 358 56V78Q358 98 337 98H271Q249 98 249 77V22Q249 0 272 0ZM281 57V70Q281 76 287 76H320Q326 76 326 70V63Q326 57 320 57Z"/>
+            </g>
+          </svg>
+          <span class="sub">Avant performance</span>
+        </h1>
+        <a class="cta" href="#model"><svg class="icon"><use href="#cube"/></svg>Осмотреть в 3D<svg class="icon arrow"><use href="#arr"/></svg></a>
+      </div>
+      <dl class="numbers">
+        <div><dt>Мощность</dt><dd>630 <span>л.с.</span></dd></div>
+        <div><dt>Разгон 0–100 км/ч</dt><dd>3,4 <span>с</span></dd></div>
+        <div><dt>Макс. скорость</dt><dd>305 <span>км/ч</span></dd></div>
+      </dl>
+    </section>
+    <section class="page" id="model" aria-label="3D-модель" inert>
+      <div id="stage">
+        <canvas id="car" tabindex="0" aria-label="Трёхмерная модель. Вращайте перетаскиванием или стрелками, приближайте клавишами плюс и минус"></canvas>
+        <div id="loading" role="status">Загружаем модель…</div>
+      </div>
+      <div class="model-top"><p class="kicker"><i></i>RS 6 Avant</p><h2>Осмотр 360°</h2></div>
+      <div class="tools" role="group" aria-label="Управление камерой">
+        <button data-tool="zoomIn" title="Приблизить" aria-label="Приблизить"><svg class="icon"><use href="#plus"/></svg></button>
+        <button data-tool="zoomOut" title="Отдалить" aria-label="Отдалить"><svg class="icon"><use href="#minus"/></svg></button>
+        <button data-tool="rotate" title="Автовращение" aria-label="Автовращение" aria-pressed="false"><svg class="icon"><use href="#spin"/></svg></button>
+        <button data-tool="reset" title="Исходный ракурс" aria-label="Исходный ракурс"><svg class="icon"><use href="#reset"/></svg></button>
+      </div>
+      <div class="finishes">
+        <p id="paintName" aria-live="polite">Серый Daytona</p>
+        <div class="swatches" role="group" aria-label="Цвет кузова">
+          <button style="--swatch:#777b83" aria-pressed="true" aria-label="Серый Daytona"></button>
+          <button style="--swatch:#e8e9eb" aria-pressed="false" aria-label="Белый Glacier"></button>
+          <button style="--swatch:#b3091b" aria-pressed="false" aria-label="Красный Tango"></button>
+          <button style="--swatch:#144989" aria-pressed="false" aria-label="Синий Ascari"></button>
+          <button style="--swatch:#21232a" aria-pressed="false" aria-label="Чёрный Mythos"></button>
+        </div>
+      </div>
+      <p class="hint"><svg class="icon"><use href="#move"/></svg>Тяните, чтобы вращать</p>
+    </section>
+    <section class="page" id="performance" aria-label="Динамика" inert>
+      <canvas id="tunnel" aria-hidden="true"></canvas>
+      <div class="dynamics">
+        <div class="cluster">
+          <svg id="gauge" viewBox="0 0 540 500" aria-hidden="true"></svg>
+          <div class="readout">
+            <div class="drive" aria-label="Передача"><i></i>S<span id="gear">1</span></div>
+            <strong id="speed">0</strong><small>км/ч</small>
+            <div class="revs"><span id="rpm">850</span> об/мин</div>
+          </div>
+        </div>
+        <div class="copy">
+          <p class="kicker"><i></i>Динамика</p>
+          <h2>305 <span>км/ч</span></h2>
+          <p>С места до <span class="unit">100 км/ч</span> за 3,4&#160;секунды. На старте полный привод quattro передаёт тягу V8 на все четыре колеса.</p>
+          <p>У версии performance ограничитель срабатывает на <span class="unit">280 км/ч</span>. Пакет RS Dynamic plus повышает предел до <span class="unit">305 км/ч</span> и добавляет керамические тормоза.</p>
+          <div class="playback"><button class="cta" id="play"><svg class="icon"><use href="#play-icon"/></svg><span>Запустить разгон</span></button><button id="restart" class="round" title="Начать заново" aria-label="Начать заново"><svg class="icon"><use href="#reset"/></svg></button></div>
+          <small class="note">Анимация разгона в ускоренном времени</small>
+        </div>
+      </div>
+    </section>
+    <section class="page" id="specs" aria-label="Характеристики" inert>
+      <div class="photo"><img src="assets/rear.webp" decoding="async" fetchpriority="low" alt="Задние фонари и двойной овальный выхлоп Audi RS 6"></div>
+      <div class="details">
+        <p class="kicker"><i></i>Характеристики</p>
+        <h2>4.0 TFSI <b>V8</b></h2>
+        <p>V8 с двумя турбинами выдаёт все 850&#160;Н·м уже при <span class="unit">2 300 об/мин</span>.</p>
+        <dl>
+          <div><dt>Рабочий объём</dt><dd>3 996 см³</dd></div>
+          <div><dt>Мощность</dt><dd>630 л.с. при 6 000 об/мин</dd></div>
+          <div><dt>Крутящий момент</dt><dd>850 Н·м при 2 300–4 500 об/мин</dd></div>
+          <div><dt>Коробка передач</dt><dd>8-ступенчатая tiptronic</dd></div>
+          <div><dt>Привод</dt><dd>Постоянный полный quattro</dd></div>
+          <div><dt>Масса без водителя</dt><dd>2 090 кг</dd></div>
+        </dl>
+        <a class="source" href="https://uploads.audi-mediacenter.com/system/production/car_motorizations/1370/file_en/166de9727de38a5c299b6abc81e611a4b7b28256/eTD-Audi-RS6-Avant-performance-TFSI-463kW_241008.pdf" target="_blank" rel="noopener">Технические данные Audi · PDF<svg class="icon"><use href="#arr"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <div class="pager" role="group" aria-label="Листать разделы">
+    <div class="counter"><span id="index">01</span><div class="line"><i></i></div><span>04</span></div>
+    <button class="round prev" aria-label="Предыдущий раздел"><svg class="icon"><use href="#arr"/></svg></button>
+    <button class="round next" aria-label="Следующий раздел"><svg class="icon"><use href="#arr"/></svg></button>
+  </div>
+  <div class="sr" id="announce" aria-live="polite"></div>
+</body>
+</html>
